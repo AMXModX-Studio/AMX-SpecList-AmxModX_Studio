@@ -1,9 +1,8 @@
 # [AMX] SpecList **[AmxModX Studio](https://github.com/AMXModX-Studio)**
 ![](https://img.shields.io/badge/AmxModX-1.9-blue)
 ![](https://img.shields.io/badge/ReAPI-red)
->A task for the client
 
-+ **Developer**: @github/NightMira
++ **Developer**: [NightMira](https://github.com/NightMira)
 + **Cost**: 300
 + **Name**: SpecList 
 + **Client**: [Алексей Артеев](https://vk.com/id309432368)
