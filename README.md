@@ -15,3 +15,7 @@
 - [X] Add `Task` for HUDs
 - [X] Get Spectator Names in task
 - [X] Add Spectator Names to Alive Players HUDs
+
+## Change Log
++ **1.0 - Release**
++ **1.0.1 - Fix Show HUDs**
