@@ -9,7 +9,7 @@
 #define UPDATEINTERVAL 1.0
 
 new const PLUGIN[] = "SpecList";
-new const VERSION[] = "1.0.1";
+new const VERSION[] = "1.1";
 new const AUTHOR[] = "jbengine";
 
 new gMaxPlayers;
@@ -31,7 +31,7 @@ public tskShowSpec()
 	
 	for( new alive = 1; alive <= gMaxPlayers; alive++ )
 	{
-		new bool:sendTo[33];
+		//new bool:sendTo[33];
 		send = false;
 		
 		if( !is_user_alive(alive) )
@@ -39,10 +39,10 @@ public tskShowSpec()
 			continue;
 		}
 		
-		sendTo[alive] = false;
+		//sendTo[alive] = false;
 		
 		get_user_name(alive, szName, 32);
-		format(szHud, 45, "Наблюдающие за %s:^n", szName);
+		format(szHud, charsmax(szHud), "Наблюдающие за %s:^n", szName);
 		
 		for( new dead = 1; dead <= gMaxPlayers; dead++ )
 		{
@@ -60,7 +60,7 @@ public tskShowSpec()
 					add(szName, 33, "^n", 0);
 					add(szHud, 1101, szName, 0);
 					send = true;
-					sendTo[dead] = true;
+					//sendTo[dead] = true;
 					
 				}
 			}
@@ -70,12 +70,12 @@ public tskShowSpec()
 		{
 			for( new i = 1; i <= gMaxPlayers; i++ )
 			{
-				if(sendTo[i]) {
+				//if(sendTo[i]) {
 					set_hudmessage(RED, GREEN, BLUE,
 						0.75, 0.15, 0, 0.0, UPDATEINTERVAL + 0.1, 0.0, 0.0, -1);
 				
 					show_hudmessage(i, szHud);
-				}
+				//}
 			}
 		}
 	}
