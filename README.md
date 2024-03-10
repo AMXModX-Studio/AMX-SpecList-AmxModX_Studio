@@ -20,3 +20,4 @@
 + **1.0 - Release**
 + **1.0.1 - Fix Show HUDs**
 + **1.1 - Add HUDs for Alive**
++ **1.1.1 - BugFix**
